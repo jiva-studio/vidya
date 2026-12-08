@@ -51,7 +51,7 @@
     "eslint-plugin-vue": "^9.9.0",
     "fake-indexeddb": "^6.2.5",
     "jsdom": "^27.4.0",
-    "terser": "^5.4.0",
+    "terser": "^5.51.4",
     "vite": "^8.3.0",
     "vitest": "^5.0.1",
     "vue-tsc": "^2.1.10"
